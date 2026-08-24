@@ -8,6 +8,10 @@ Sponsors, please double check the information below to make sure you're prepared
 
 Sponsor prizes are set up as Gitcoin bounties in [this very repo](https://github.com/ethglobal/ethsanfrancisco-bounties). Sponsors will be adding to these up until the hackathon begins so check back for new ones! The main prizes will be announced at the end of the hackathon as a surprise :)
 
+### 0x Protocol
+* **Prize:** 2 x 2500 ZRX (Two bounties for the best two projects using 0x)
+* **Details:** See our post [0x at SF Blockchain week](https://blog.0xproject.com/0x-at-sf-blockchain-week-518f4caaad5a) for ideas.
+
 ## How to win prizes for dummies
 
 ### 1) Make sure you're eligible to participate!
